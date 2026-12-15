@@ -522,21 +522,7 @@ All AI-assisted outputs were reviewed against the actual codebase and build/test
 - AST-based semantic code analysis and cross-file dependency graphs
 - Automated end-to-end browser testing (Playwright/Cypress) across desktop and mobile viewports
 - Improved GitHub import retry/backoff handling for transient network failures
-
----
-
-## Screenshots and Demo
-
-No verified UI screenshots or live deployment URLs are currently included in the repository.
-
-**Recommended screenshots to capture and add to `docs/screenshots/` (or similar) before final submission:**
-1. **Dashboard** — Full workspace overview with hero and saved repository cards
-2. **Repository Analyzer** — GitHub URL import form and validation/feedback states
-3. **Repository Analysis Report** — Report header and 4 analytics metric cards
-4. **Language Distribution** — SVG donut chart and percentage breakdown bars
-5. **Knowledge Log** — Note creation form and saved Finding/Decision/Bug entries
-6. **Markdown Export** — Exported `.md` report preview
-
+  
 ---
 
 ## Author
@@ -544,4 +530,4 @@ No verified UI screenshots or live deployment URLs are currently included in the
 - **Author:** Bamathi G
 - **Project:** RepoLens
 - **Institution:** KPR Institute of Engineering and Technology
-- **Repository:** `<your-public-github-repository-url>` *(placeholder — add your public repository link)*
+- **Repository:** https://github.com/Bamathi-2007/RepoLens
